@@ -1,0 +1,361 @@
+{
+  "stage": "Stage 6 - Intelligent Decision Support Design",
+  "executed_utc": "2026-12-02T11:16:23.158385+00:00",
+  "thresholds": {
+    "edge_sliver_min_area_fraction": 0.1,
+    "pop_high_q3_jiwa_per_km2": 5252.39,
+    "pop_very_high_p85_jiwa_per_km2": 7033.23,
+    "built_up_osm_min_verified": 0.03,
+    "built_up_high_verified": 0.1,
+    "poi_high_density_per_km2": 12.0,
+    "gmm_uncertainty_prob_threshold": 0.8
+  },
+  "total_cells": 268,
+  "rule_counts": {
+    "R5": 168,
+    "R1a": 28,
+    "R4": 28,
+    "R3": 24,
+    "R2": 14,
+    "R1b": 6
+  },
+  "priority_tier_counts": {
+    "Pinggiran / Kepadatan Rendah": 137,
+    "Permukiman Menengah (Observasi)": 31,
+    "Tidak Berlaku": 28,
+    "Koridor Sekunder": 24,
+    "Prioritas Verifikasi Menengah": 19,
+    "Hotspot Inti": 14,
+    "Prioritas Verifikasi Tinggi": 9,
+    "Audit Pemetaan OSM": 6
+  },
+  "decision_distribution": [
+    {
+      "decision_class": "High Commercial Concentration",
+      "label_id": "Konsentrasi Komersial Tinggi",
+      "jumlah_sel": 14,
+      "pangsa_sel_pct": 5.22,
+      "total_poi": 78,
+      "total_pop_2025": 32128.5,
+      "mean_pop_density": 9179.6,
+      "mean_poi_density": 22.29,
+      "mean_built_up_ratio": 0.173,
+      "rule_ids": "R2",
+      "per_kecamatan": {
+        "Sidorejo": 8,
+        "Tingkir": 3,
+        "Sidomukti": 2,
+        "Argomulyo": 1
+      }
+    },
+    {
+      "decision_class": "Moderate Commercial Activity",
+      "label_id": "Aktivitas Komersial Sedang",
+      "jumlah_sel": 24,
+      "pangsa_sel_pct": 8.96,
+      "total_poi": 30,
+      "total_pop_2025": 32923.5,
+      "mean_pop_density": 5539.0,
+      "mean_poi_density": 5.18,
+      "mean_built_up_ratio": 0.0751,
+      "rule_ids": "R3",
+      "per_kecamatan": {
+        "Sidorejo": 11,
+        "Sidomukti": 6,
+        "Argomulyo": 4,
+        "Tingkir": 3
+      }
+    },
+    {
+      "decision_class": "Potential Commercial Service Gap",
+      "label_id": "Potensi Kesenjangan Layanan Komersial",
+      "jumlah_sel": 28,
+      "pangsa_sel_pct": 10.45,
+      "total_poi": 0,
+      "total_pop_2025": 46098.1,
+      "mean_pop_density": 7254.4,
+      "mean_poi_density": 0.0,
+      "mean_built_up_ratio": 0.1049,
+      "rule_ids": "R4",
+      "per_kecamatan": {
+        "Argomulyo": 11,
+        "Sidomukti": 8,
+        "Sidorejo": 5,
+        "Tingkir": 4
+      }
+    },
+    {
+      "decision_class": "Low Commercial Activity",
+      "label_id": "Aktivitas Komersial Rendah",
+      "jumlah_sel": 168,
+      "pangsa_sel_pct": 62.69,
+      "total_poi": 0,
+      "total_pop_2025": 83848.9,
+      "mean_pop_density": 2204.2,
+      "mean_poi_density": 0.0,
+      "mean_built_up_ratio": 0.0142,
+      "rule_ids": "R5",
+      "per_kecamatan": {
+        "Argomulyo": 68,
+        "Sidorejo": 42,
+        "Tingkir": 32,
+        "Sidomukti": 26
+      }
+    },
+    {
+      "decision_class": "Insufficient Data",
+      "label_id": "Data Tidak Memadai",
+      "jumlah_sel": 34,
+      "pangsa_sel_pct": 12.69,
+      "total_poi": 0,
+      "total_pop_2025": 8022.1,
+      "mean_pop_density": 1783.2,
+      "mean_poi_density": 0.0,
+      "mean_built_up_ratio": 0.0015,
+      "rule_ids": "R1a, R1b",
+      "per_kecamatan": {
+        "Sidorejo": 16,
+        "Tingkir": 8,
+        "Argomulyo": 6,
+        "Sidomukti": 4
+      }
+    }
+  ],
+  "decision_by_kecamatan": {
+    "High Commercial Concentration": {
+      "Sidorejo": 8,
+      "Sidomukti": 2,
+      "Tingkir": 3,
+      "Argomulyo": 1
+    },
+    "Moderate Commercial Activity": {
+      "Sidorejo": 11,
+      "Sidomukti": 6,
+      "Tingkir": 3,
+      "Argomulyo": 4
+    },
+    "Potential Commercial Service Gap": {
+      "Sidorejo": 5,
+      "Sidomukti": 8,
+      "Tingkir": 4,
+      "Argomulyo": 11
+    },
+    "Low Commercial Activity": {
+      "Sidorejo": 42,
+      "Sidomukti": 26,
+      "Tingkir": 32,
+      "Argomulyo": 68
+    },
+    "Insufficient Data": {
+      "Sidorejo": 16,
+      "Sidomukti": 4,
+      "Tingkir": 8,
+      "Argomulyo": 6
+    }
+  },
+  "representative_examples": {
+    "High Commercial Concentration": {
+      "grid_id": "SLTG_R16_C08",
+      "kecamatan": "Sidorejo",
+      "area_km2": 0.25,
+      "poi_total_count": 12,
+      "poi_density_per_km2": 48.0,
+      "pop_est_2025": 2333.4,
+      "pop_density_per_km2": 9333.4,
+      "building_count": 199,
+      "built_up_ratio": 0.1605,
+      "road_density_km_per_km2": 20.22,
+      "gmm_k4_label": "K3: Konsentrasi Komersial Tinggi (Hotspot)",
+      "gmm_k4_max_proba": 1.0,
+      "rule_id": "R2",
+      "priority_tier": "Hotspot Inti",
+      "decision_label_id": "Konsentrasi Komersial Tinggi",
+      "rule_explanation": "Kepadatan fasilitas komersial terpetakan tinggi (12 POI, 48.00 POI/km² ≥ 12.0 atau termasuk Klaster GMM K3), didukung kepadatan penduduk 9,333.4 jiwa/km² dan rasio terbangun 0.161."
+    },
+    "Moderate Commercial Activity": {
+      "grid_id": "SLTG_R12_C08",
+      "kecamatan": "Argomulyo",
+      "area_km2": 0.25,
+      "poi_total_count": 2,
+      "poi_density_per_km2": 8.0,
+      "pop_est_2025": 2568.3,
+      "pop_density_per_km2": 10273.2,
+      "building_count": 322,
+      "built_up_ratio": 0.1664,
+      "road_density_km_per_km2": 23.7,
+      "gmm_k4_label": "K2: Aktivitas Komersial Sedang",
+      "gmm_k4_max_proba": 1.0,
+      "rule_id": "R3",
+      "priority_tier": "Koridor Sekunder",
+      "decision_label_id": "Aktivitas Komersial Sedang",
+      "rule_explanation": "Terdapat aktivitas komersial terpetakan skala sedang (2 POI, 8.00 POI/km², di bawah ambang hotspot 12.0 POI/km², selaras Klaster GMM K2) dengan kepadatan penduduk 10,273.2 jiwa/km²."
+    },
+    "Potential Commercial Service Gap": {
+      "grid_id": "SLTG_R13_C08",
+      "kecamatan": "Sidomukti",
+      "area_km2": 0.25,
+      "poi_total_count": 0,
+      "poi_density_per_km2": 0.0,
+      "pop_est_2025": 2841.7,
+      "pop_density_per_km2": 11366.7,
+      "building_count": 522,
+      "built_up_ratio": 0.2229,
+      "road_density_km_per_km2": 24.62,
+      "gmm_k4_label": "K1: Permukiman Padat Tanpa POI Terpetakan",
+      "gmm_k4_max_proba": 1.0,
+      "rule_id": "R4",
+      "priority_tier": "Prioritas Verifikasi Tinggi",
+      "decision_label_id": "Potensi Kesenjangan Layanan Komersial",
+      "rule_explanation": "Kepadatan estimasi penduduk tinggi (11,366.7 jiwa/km² ≥ Q3 5,252.39) dan kawasan terbangun terpetakan baik di OSM (built_up_ratio = 0.223 ≥ 0,03, selaras Klaster GMM K1), namun belum terdapat fasilitas komersial formal terpetakan (0 POI). Status: Prioritas Verifikasi Tinggi."
+    },
+    "Low Commercial Activity": {
+      "grid_id": "SLTG_R11_C02",
+      "kecamatan": "Sidomukti",
+      "area_km2": 0.2034,
+      "poi_total_count": 0,
+      "poi_density_per_km2": 0.0,
+      "pop_est_2025": 357.8,
+      "pop_density_per_km2": 1758.6,
+      "building_count": 0,
+      "built_up_ratio": 0.0,
+      "road_density_km_per_km2": 8.09,
+      "gmm_k4_label": "K0: Pinggiran Kepadatan Rendah",
+      "gmm_k4_max_proba": 1.0,
+      "rule_id": "R5",
+      "priority_tier": "Pinggiran / Kepadatan Rendah",
+      "decision_label_id": "Aktivitas Komersial Rendah",
+      "rule_explanation": "Kepadatan penduduk (1,758.6 jiwa/km² < Q3) dan fasilitas komersial terpetakan rendah (0 POI, built_up_ratio = 0.000, selaras Klaster GMM K0)."
+    },
+    "Insufficient Data": {
+      "grid_id": "SLTG_R15_C11",
+      "kecamatan": "Tingkir",
+      "area_km2": 0.25,
+      "poi_total_count": 0,
+      "poi_density_per_km2": 0.0,
+      "pop_est_2025": 1898.7,
+      "pop_density_per_km2": 7594.7,
+      "building_count": 28,
+      "built_up_ratio": 0.0088,
+      "road_density_km_per_km2": 20.46,
+      "gmm_k4_label": "K0: Pinggiran Kepadatan Rendah",
+      "gmm_k4_max_proba": 0.999,
+      "rule_id": "R1b",
+      "priority_tier": "Audit Pemetaan OSM",
+      "decision_label_id": "Data Tidak Memadai",
+      "rule_explanation": "Estimasi populasi tinggi (7,594.7 jiwa/km² ≥ Q3 5,252.39) dan 0 POI, tetapi cakupan tapak bangunan OSM sangat rendah (built_up_ratio = 0.0088 < 0,03). Kondisi ini mengindikasikan kurangnya pemetaan sukarelawan OSM (under-mapping) sehingga ditahan sebagai Insufficient Data."
+    }
+  },
+  "top_10_service_gap_grids": [
+    {
+      "grid_id": "SLTG_R13_C08",
+      "kecamatan": "Sidomukti",
+      "pop_est_2025": 2841.68,
+      "pop_density_per_km2": 11366.72,
+      "building_count": 522,
+      "built_up_ratio": 0.222863,
+      "road_density_km_per_km2": 24.6152,
+      "gmm_k4_max_proba": 1.0,
+      "priority_tier": "Prioritas Verifikasi Tinggi"
+    },
+    {
+      "grid_id": "SLTG_R13_C07",
+      "kecamatan": "Sidomukti",
+      "pop_est_2025": 2552.19,
+      "pop_density_per_km2": 10208.76,
+      "building_count": 395,
+      "built_up_ratio": 0.166239,
+      "road_density_km_per_km2": 20.945,
+      "gmm_k4_max_proba": 0.9999,
+      "priority_tier": "Prioritas Verifikasi Tinggi"
+    },
+    {
+      "grid_id": "SLTG_R06_C12",
+      "kecamatan": "Argomulyo",
+      "pop_est_2025": 341.01,
+      "pop_density_per_km2": 9877.53,
+      "building_count": 8,
+      "built_up_ratio": 0.056471,
+      "road_density_km_per_km2": 13.4475,
+      "gmm_k4_max_proba": 0.5263,
+      "priority_tier": "Prioritas Verifikasi Menengah"
+    },
+    {
+      "grid_id": "SLTG_R11_C09",
+      "kecamatan": "Argomulyo",
+      "pop_est_2025": 2381.57,
+      "pop_density_per_km2": 9526.28,
+      "building_count": 426,
+      "built_up_ratio": 0.184758,
+      "road_density_km_per_km2": 24.6132,
+      "gmm_k4_max_proba": 1.0,
+      "priority_tier": "Prioritas Verifikasi Tinggi"
+    },
+    {
+      "grid_id": "SLTG_R11_C08",
+      "kecamatan": "Argomulyo",
+      "pop_est_2025": 2016.9,
+      "pop_density_per_km2": 8067.6,
+      "building_count": 258,
+      "built_up_ratio": 0.129413,
+      "road_density_km_per_km2": 21.2183,
+      "gmm_k4_max_proba": 0.9999,
+      "priority_tier": "Prioritas Verifikasi Tinggi"
+    },
+    {
+      "grid_id": "SLTG_R10_C10",
+      "kecamatan": "Argomulyo",
+      "pop_est_2025": 1979.66,
+      "pop_density_per_km2": 7918.64,
+      "building_count": 514,
+      "built_up_ratio": 0.179321,
+      "road_density_km_per_km2": 21.711,
+      "gmm_k4_max_proba": 1.0,
+      "priority_tier": "Prioritas Verifikasi Tinggi"
+    },
+    {
+      "grid_id": "SLTG_R12_C06",
+      "kecamatan": "Sidomukti",
+      "pop_est_2025": 1932.98,
+      "pop_density_per_km2": 7731.92,
+      "building_count": 236,
+      "built_up_ratio": 0.111937,
+      "road_density_km_per_km2": 19.7526,
+      "gmm_k4_max_proba": 0.9997,
+      "priority_tier": "Prioritas Verifikasi Tinggi"
+    },
+    {
+      "grid_id": "SLTG_R11_C07",
+      "kecamatan": "Sidomukti",
+      "pop_est_2025": 1920.78,
+      "pop_density_per_km2": 7683.12,
+      "building_count": 222,
+      "built_up_ratio": 0.101085,
+      "road_density_km_per_km2": 19.5382,
+      "gmm_k4_max_proba": 0.9994,
+      "priority_tier": "Prioritas Verifikasi Tinggi"
+    },
+    {
+      "grid_id": "SLTG_R14_C06",
+      "kecamatan": "Sidomukti",
+      "pop_est_2025": 1878.28,
+      "pop_density_per_km2": 7513.12,
+      "building_count": 263,
+      "built_up_ratio": 0.128558,
+      "road_density_km_per_km2": 18.4271,
+      "gmm_k4_max_proba": 0.9999,
+      "priority_tier": "Prioritas Verifikasi Tinggi"
+    },
+    {
+      "grid_id": "SLTG_R13_C11",
+      "kecamatan": "Tingkir",
+      "pop_est_2025": 1865.9,
+      "pop_density_per_km2": 7463.6,
+      "building_count": 175,
+      "built_up_ratio": 0.064011,
+      "road_density_km_per_km2": 22.3648,
+      "gmm_k4_max_proba": 0.9929,
+      "priority_tier": "Prioritas Verifikasi Menengah"
+    }
+  ],
+  "generated_figure": "reports/figures/decision_01_peta_keputusan_salatiga.png"
+}

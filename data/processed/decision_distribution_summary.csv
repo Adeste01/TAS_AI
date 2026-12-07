@@ -1,0 +1,6 @@
+decision_class,label_id,jumlah_sel,pangsa_sel_pct,total_poi,total_pop_2025,mean_pop_density,mean_poi_density,mean_built_up_ratio,rule_ids,per_kecamatan
+High Commercial Concentration,Konsentrasi Komersial Tinggi,14,5.22,78,32128.5,9179.6,22.29,0.173,R2,"{'Sidorejo': 8, 'Tingkir': 3, 'Sidomukti': 2, 'Argomulyo': 1}"
+Moderate Commercial Activity,Aktivitas Komersial Sedang,24,8.96,30,32923.5,5539.0,5.18,0.0751,R3,"{'Sidorejo': 11, 'Sidomukti': 6, 'Argomulyo': 4, 'Tingkir': 3}"
+Potential Commercial Service Gap,Potensi Kesenjangan Layanan Komersial,28,10.45,0,46098.1,7254.4,0.0,0.1049,R4,"{'Argomulyo': 11, 'Sidomukti': 8, 'Sidorejo': 5, 'Tingkir': 4}"
+Low Commercial Activity,Aktivitas Komersial Rendah,168,62.69,0,83848.9,2204.2,0.0,0.0142,R5,"{'Argomulyo': 68, 'Sidorejo': 42, 'Tingkir': 32, 'Sidomukti': 26}"
+Insufficient Data,Data Tidak Memadai,34,12.69,0,8022.1,1783.2,0.0,0.0015,"R1a, R1b","{'Sidorejo': 16, 'Tingkir': 8, 'Argomulyo': 6, 'Sidomukti': 4}"

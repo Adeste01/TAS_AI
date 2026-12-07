@@ -1,0 +1,4 @@
+cluster_id,cluster_label,jumlah_sel,pangsa_sel_pct,total_poi,pangsa_poi_pct,mean_poi_density,median_poi_density,mean_poi_diversity,total_pop_2025,pangsa_pop_pct,mean_pop_density,median_pop_density,mean_building_density,mean_built_up_ratio,mean_road_density,distribusi_kecamatan
+0,KM3-0: Pinggiran Kepadatan Rendah,136,56.67,7,6.48,0.225,0.0,0.05,49585.6,24.45,1614.4,1606.1,23.4,0.0048,7.9,"Argomulyo: 53, Sidorejo: 39, Tingkir: 23, Sidomukti: 21"
+1,KM3-1: Permukiman Padat Minim POI,74,30.83,1,0.93,0.054,0.0,0.01,92412.3,45.57,5526.2,5209.2,601.0,0.065,18.19,"Argomulyo: 27, Tingkir: 16, Sidorejo: 16, Sidomukti: 15"
+2,KM3-2: Zona Komersial & Urban Aktif,30,12.5,100,92.59,13.388,8.826,1.7,60775.8,29.97,8114.2,8829.2,1029.1,0.1379,20.26,"Sidorejo: 13, Sidomukti: 7, Tingkir: 6, Argomulyo: 4"

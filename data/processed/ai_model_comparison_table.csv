@@ -1,0 +1,21 @@
+scheme,model,covariance_type,k,silhouette,davies_bouldin,calinski_harabasz,bic,aic,inertia,avg_max_proba,stability_ari_5seed,min_cluster_size,max_cluster_size,cluster_sizes,cov_variance_collapsed
+selective_log1p_scaled,K-Means,-,2,0.5058,0.8539,275.15,,,445.25,,1.0,78,162,"[162, 78]",False
+selective_log1p_scaled,GMM,full,2,0.4808,0.9085,146.39,-579.36,-680.3,,0.9997,1.0,39,201,"[201, 39]",True
+selective_log1p_scaled,GMM,tied,2,0.4606,0.9206,229.46,2055.96,1989.83,,0.9747,1.0,88,152,"[152, 88]",False
+selective_log1p_scaled,GMM,spherical,2,0.4162,0.8728,205.35,2087.49,2049.2,,0.9871,1.0,113,127,"[127, 113]",False
+selective_log1p_scaled,K-Means,-,3,0.4901,0.7624,300.62,,,271.43,,0.9793,30,136,"[136, 74, 30]",False
+selective_log1p_scaled,GMM,full,3,0.284,0.945,88.31,-570.11,-723.26,,0.9999,1.0,6,202,"[202, 32, 6]",True
+selective_log1p_scaled,GMM,tied,3,0.4383,0.9136,205.98,1779.8,1696.27,,0.9701,1.0,38,144,"[144, 58, 38]",False
+selective_log1p_scaled,GMM,spherical,3,0.4458,0.7921,257.0,1899.39,1840.21,,0.9749,1.0,22,112,"[112, 106, 22]",False
+selective_log1p_scaled,K-Means,-,4,0.3934,0.9314,274.63,,,213.76,,0.975,30,95,"[95, 72, 43, 30]",False
+selective_log1p_scaled,GMM,full,4,0.2524,0.9956,117.01,-1356.72,-1562.08,,0.9992,0.9861,8,127,"[127, 75, 30, 8]",True
+selective_log1p_scaled,GMM,tied,4,0.4366,1.0269,176.61,1474.18,1373.24,,0.9704,1.0,14,143,"[143, 59, 24, 14]",False
+selective_log1p_scaled,GMM,spherical,4,0.3745,0.9146,270.96,1835.59,1755.53,,0.9445,1.0,30,84,"[84, 82, 44, 30]",False
+selective_log1p_scaled,K-Means,-,5,0.4137,0.9102,261.13,,,176.32,,0.9833,14,94,"[94, 65, 43, 24, 14]",False
+selective_log1p_scaled,GMM,full,5,0.1884,0.9917,89.57,-1356.62,-1614.19,,0.9994,0.992,2,127,"[127, 75, 29, 7, 2]",True
+selective_log1p_scaled,GMM,tied,5,0.379,0.9969,185.32,1488.16,1369.82,,0.9211,0.8677,14,121,"[121, 59, 24, 22, 14]",False
+selective_log1p_scaled,GMM,spherical,5,0.29,0.9741,209.24,1660.09,1559.15,,0.9537,0.9635,26,82,"[82, 48, 46, 38, 26]",False
+selective_log1p_scaled,K-Means,-,6,0.3625,0.9515,249.59,,,151.58,,0.9616,14,65,"[65, 54, 43, 40, 24, 14]",False
+selective_log1p_scaled,GMM,full,6,0.1698,1.3288,98.77,-1366.99,-1676.77,,0.9763,0.8559,3,83,"[83, 75, 44, 25, 10, 3]",True
+selective_log1p_scaled,GMM,tied,6,0.3904,0.9367,183.11,1451.57,1315.82,,0.9242,0.9483,10,121,"[121, 59, 22, 14, 14, 10]",False
+selective_log1p_scaled,GMM,spherical,6,0.2824,1.257,162.85,1627.82,1506.0,,0.9449,0.8978,16,62,"[62, 52, 44, 33, 33, 16]",False

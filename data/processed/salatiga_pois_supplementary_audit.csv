@@ -1,0 +1,14 @@
+osm_uid,osm_type,osm_id,name,amenity,shop,lat,lon
+node/1743994590,node,1743994590,Kios Buah Salatiga,marketplace,,-7.3330901,110.5051
+node/3446720742,node,3446720742,Pasar Banyuputih,marketplace,,-7.3194158,110.4853999
+node/5806974564,node,5806974564,Roma,,department_store,-7.3296541,110.5045453
+way/297302835,way,297302835,Pasaraya 1 Salatiga,marketplace,,-7.3300511,110.5051984
+way/297302862,way,297302862,Pasar Eks Hasil,marketplace,,-7.3295383,110.5050997
+way/297302866,way,297302866,Shopping Center,marketplace,,-7.3269264,110.5049982
+way/297303008,way,297303008,Pasar Blauran,marketplace,,-7.3274826,110.5074537
+way/297303047,way,297303047,Pasaraya 2 Salatiga,marketplace,,-7.3284849,110.5048638
+way/298733598,way,298733598,Pasar Rejosari,marketplace,,-7.3370387,110.4982472
+way/328930651,way,328930651,Pasar Loak,marketplace,,-7.3263729,110.505533
+way/409973146,way,409973146,Pasar Jetis,marketplace,,-7.321956,110.4962112
+way/782554438,way,782554438,Pasar Blauran II,marketplace,,-7.3283554,110.5070373
+way/1417955863,way,1417955863,Pasar Noborejo,marketplace,,-7.3844182,110.5145619
