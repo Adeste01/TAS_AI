@@ -1,0 +1,65 @@
+{
+  "timestamp_utc": "2026-12-01T14:32:44.557136+00:00",
+  "geoboundaries_idn_adm2": {
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM2/",
+    "content_type": "application/json; charset=utf-8",
+    "content_length": "2270",
+    "data": {
+      "Continent": "Asia",
+      "UNSDG-region": "Eastern and South-Eastern Asia",
+      "UNSDG-subregion": "South-Eastern Asia",
+      "admUnitCount": "519",
+      "boundaryCanonical": "regency, city",
+      "boundaryID": "IDN-ADM2-22746128",
+      "boundaryISO": "IDN",
+      "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "boundaryName": "Indonesia",
+      "boundarySource": "Badan Pusat Statistik (BPS - Statistics Indonesia), World Food Programme, OCHA ROAP",
+      "boundarySourceURL": "https://data.humdata.org/dataset/indonesia-administrative-boundary-polygons-lines-and-places-levels-0-4b",
+      "boundaryType": "ADM2",
+      "boundaryYear": "2020",
+      "boundaryYearRepresented": "2020",
+      "buildDate": "Nov 02, 2026",
+      "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2.geojson",
+      "imagePreview": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2-PREVIEW.png",
+      "licenseDetail": "",
+      "licenseSource": "https://data.humdata.org/dataset/indonesia-administrative-boundary-polygons-lines-and-places-levels-0-4b",
+      "maxAreaSqKM": "44014.032000640575",
+      "maxPerimeterLengthKM": "3634.138024399851",
+      "maxVertices": "216482",
+      "meanAreaSqKM": "3643.6883525915237",
+      "meanPerimeterLengthKM": "436.9705237671862",
+      "meanVertices": "7366.0",
+      "minAreaSqKM": "10.783104526832256",
+      "minPerimeterLengthKM": "20.922326028754455",
+      "minVertices": "172",
+      "simplifiedGeometryGeoJSON": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2_simplified.geojson",
+      "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+      "staticDownloadLink": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2-all.zip",
+      "tjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2.topojson",
+      "worldBankIncomeGroup": "Lower-middle-income Countries"
+    }
+  },
+  "geoboundaries_idn_adm3": {
+    "ok": false,
+    "status": 404,
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM3/",
+    "error": "HTTP 404: Not Found"
+  },
+  "gadm41_idn_adm3_json_zip_head": {
+    "ok": true,
+    "status": 200,
+    "final_url": "https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_IDN_3.json.zip",
+    "content_type": "application/zip",
+    "content_length": "2818969"
+  },
+  "gadm41_idn_gpkg_head": {
+    "ok": true,
+    "status": 200,
+    "final_url": "https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_IDN.gpkg",
+    "content_type": "application/geopackage+sqlite3",
+    "content_length": "468463616"
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "pipeline": "Stage 3 - Spatial Preprocessing & Grid Generation",
+  "executed_utc": "2026-12-01T15:12:46.352272+00:00",
+  "parameters": {
+    "crs_source": "EPSG:4326",
+    "crs_metric": "EPSG:32749",
+    "grid_size_m": 500.0,
+    "full_cell_area_km2": 0.25,
+    "edge_sliver_min_fraction": 0.1,
+    "min_pop_for_ratio": 50.0
+  },
+  "salatiga_boundary": {
+    "source_file": "data\\raw\\osm\\salatiga_boundary_osm_raw.json",
+    "osm_relation_id": 9686812,
+    "osm3s_timestamp": "2026-12-01T15:00:06Z",
+    "is_valid": true,
+    "area_km2_utm49s": 53.0654,
+    "bounds_wgs84": [
+      110.468758,
+      -7.388816,
+      110.535226,
+      -7.285964
+    ]
+  },
+  "kecamatan_boundaries": {
+    "source_file": "data\\raw\\gadm\\gadm41_IDN_3.json.zip",
+    "kecamatan_count": 4,
+    "kecamatan_names": [
+      "Argomulyo",
+      "Sidomukti",
+      "Sidorejo",
+      "Tingkir"
+    ],
+    "gadm_total_area_km2": 53.0934,
+    "osm_total_area_km2": 53.0654,
+    "osm_gadm_intersection_km2": 52.3231,
+    "osm_gadm_iou": 0.9753,
+    "per_kecamatan_gadm_area_km2": {
+      "Argomulyo": 18.4194,
+      "Sidomukti": 10.4285,
+      "Sidorejo": 14.7463,
+      "Tingkir": 9.4992
+    },
+    "all_valid_geometries": true
+  },
+  "pois": {
+    "source_file": "data\\raw\\osm\\salatiga_pois_osm_raw.json",
+    "osm3s_timestamp": "2026-12-01T15:01:06Z",
+    "raw_elements_total": 121,
+    "duplicate_osmid_removed": 0,
+    "dropped_missing_coord": 0,
+    "primary_pois_before_boundary_check": 108,
+    "outside_salatiga_boundary_removed": 0,
+    "clean_primary_pois_total": 108,
+    "supplementary_audit_objects_total": 13,
+    "by_category": {
+      "restaurant_food": 57,
+      "minimarket_supermarket": 27,
+      "coffee_shop_cafe": 21,
+      "shopping_mall": 3
+    },
+    "by_kecamatan": {
+      "Sidorejo": 65,
+      "Sidomukti": 20,
+      "Tingkir": 15,
+      "Argomulyo": 8
+    },
+    "missing_name_count": 3,
+    "exact_coord_dups_lt_1m": [],
+    "near_node_way_same_cat_le_30m": [
+      {
+        "a": "node/6673701742 (BakSen Sinode)",
+        "b": "way/709896157 (Food Court Sinode)",
+        "category": "restaurant_food",
+        "dist_m": 3.62
+      }
+    ],
+    "kecamatan_nearest_fallback_count": 3
+  },
+  "buildings": {
+    "source_file": "data\\raw\\osm\\salatiga_buildings_osm_raw.json",
+    "raw_elements_total": 18076,
+    "invalid_geometries_repaired": 0,
+    "skipped_unclosed_or_empty": 0,
+    "clean_buildings_count": 18075,
+    "total_building_footprint_area_m2": 2260787.58,
+    "total_building_footprint_area_km2": 2.2608,
+    "median_building_area_m2": 81.88,
+    "all_valid_geometries": true
+  },
+  "roads": {
+    "source_file": "data\\raw\\osm\\salatiga_roads_osm_raw.json",
+    "raw_elements_total": 5297,
+    "skipped_short_or_invalid": 0,
+    "clean_road_segments_count": 5297,
+    "total_road_length_km": 695.224
+  },
+  "worldpop_2025": {
+    "source_file": "data\\raw\\worldpop\\idn_pop_2025_CN_100m_R2025A_v1.tif",
+    "clipped_file": "data\\processed\\worldpop_2025_salatiga_wgs84.tif",
+    "clipped_shape_px": [
+      124,
+      81
+    ],
+    "valid_inhabited_pixels_in_bbox": 6024,
+    "nodata_or_uninhabited_pixels_in_bbox": 4020,
+    "pixels_intersecting_salatiga": 6024,
+    "total_pop_est_2025_salatiga": 203021.17,
+    "pop_est_2025_by_kecamatan_gadm": {
+      "Argomulyo": 56589.0,
+      "Sidomukti": 48963.4,
+      "Sidorejo": 58984.4,
+      "Tingkir": 37949.5
+    },
+    "bps_disdukcapil_reference_range": "200.716 - 205.821 jiwa (referensi agregat resmi Kota Salatiga)"
+  },
+  "grid_validation": {
+    "grid_total_cells": 268,
+    "grid_valid_non_sliver_cells": 240,
+    "grid_edge_sliver_cells": 28,
+    "grid_unique_ids_ok": true,
+    "grid_all_valid_geometries": true,
+    "area_sum_grid_km2": 53.0654,
+    "area_boundary_km2": 53.0654,
+    "area_conservation_diff_km2": 0.0,
+    "poi_sum_grid": 108,
+    "poi_clean_total": 108,
+    "poi_conservation_exact": true,
+    "poi_in_edge_slivers": 0,
+    "pop_sum_grid": 203021.16,
+    "pop_clipped_pixels_total": 203021.17,
+    "pop_conservation_diff": 0.009,
+    "pop_in_edge_slivers": 247.49,
+    "built_up_ratio_over_1_capped_count": 0,
+    "valid_cells_with_poi_gt_0": 38,
+    "valid_cells_with_poi_eq_0": 202,
+    "valid_cells_by_kecamatan": {
+      "Argomulyo": 84,
+      "Sidorejo": 68,
+      "Tingkir": 45,
+      "Sidomukti": 43
+    },
+    "poi_by_kecamatan_from_grid": {
+      "Argomulyo": 9,
+      "Sidomukti": 18,
+      "Sidorejo": 64,
+      "Tingkir": 17
+    },
+    "pop_by_kecamatan_from_grid": {
+      "Argomulyo": 58267.1,
+      "Sidomukti": 46870.1,
+      "Sidorejo": 60774.5,
+      "Tingkir": 37109.4
+    },
+    "missing_values_per_column": {
+      "grid_id": 0,
+      "grid_row": 0,
+      "grid_col": 0,
+      "area_km2": 0,
+      "area_fraction": 0,
+      "is_edge_sliver": 0,
+      "centroid_lat": 0,
+      "centroid_lon": 0,
+      "kecamatan": 0,
+      "kecamatan_overlap_ratio": 0,
+      "poi_cafe_count": 0,
+      "poi_restaurant_count": 0,
+      "poi_retail_count": 0,
+      "poi_mall_count": 0,
+      "poi_total_count": 0,
+      "poi_category_diversity": 0,
+      "pop_est_2025": 0,
+      "building_count": 0,
+      "building_area_m2": 0,
+      "road_length_m": 0,
+      "poi_density_per_km2": 0,
+      "cafe_density_per_km2": 0,
+      "restaurant_density_per_km2": 0,
+      "retail_density_per_km2": 0,
+      "mall_density_per_km2": 0,
+      "pop_density_per_km2": 0,
+      "building_density_per_km2": 0,
+      "built_up_ratio": 0,
+      "road_density_km_per_km2": 0,
+      "poi_per_1000_pop": 50
+    },
+    "outlier_diagnostics_valid_cells": {
+      "poi_density_per_km2": {
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "upper_fence_iqr": 0.0,
+        "high_outlier_count": 38,
+        "max_value": 48.0
+      },
+      "pop_density_per_km2": {
+        "q1": 1366.1,
+        "median": 2715.92,
+        "q3": 5252.39,
+        "iqr": 3886.29,
+        "upper_fence_iqr": 11081.825,
+        "high_outlier_count": 1,
+        "max_value": 11366.72
+      },
+      "building_density_per_km2": {
+        "q1": 0.0,
+        "median": 20.645,
+        "q3": 497.0,
+        "iqr": 497.0,
+        "upper_fence_iqr": 1242.5,
+        "high_outlier_count": 15,
+        "max_value": 3418.91
+      },
+      "built_up_ratio": {
+        "q1": 0.0,
+        "median": 0.0077,
+        "q3": 0.0631,
+        "iqr": 0.0631,
+        "upper_fence_iqr": 0.1578,
+        "high_outlier_count": 19,
+        "max_value": 0.2648
+      },
+      "road_density_km_per_km2": {
+        "q1": 7.6808,
+        "median": 11.7015,
+        "q3": 17.6494,
+        "iqr": 9.9687,
+        "upper_fence_iqr": 32.6024,
+        "high_outlier_count": 1,
+        "max_value": 33.2593
+      }
+    }
+  }
+}

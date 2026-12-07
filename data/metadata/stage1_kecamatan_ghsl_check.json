@@ -1,0 +1,37 @@
+{
+  "timestamp_utc": "2026-12-01T14:30:47.676971+00:00",
+  "admin_relations_in_bbox": [
+    {
+      "id": 9686812,
+      "name": "Salatiga",
+      "admin_level": "5",
+      "wikidata": "Q11021",
+      "bounds": {
+        "minlat": -7.3888161,
+        "minlon": 110.4687583,
+        "maxlat": -7.2859635,
+        "maxlon": 110.5352261
+      }
+    },
+    {
+      "id": 9686813,
+      "name": "Kabupaten Semarang",
+      "admin_level": "5",
+      "wikidata": "Q10687",
+      "bounds": {
+        "minlat": -7.4969473,
+        "minlon": 110.251734,
+        "maxlat": -7.0783144,
+        "maxlon": 110.6614835
+      }
+    }
+  ],
+  "matched_kecamatan_relations": {},
+  "poi_per_kecamatan": {},
+  "ghsl_page_check": {
+    "ok": true,
+    "status": 200,
+    "matched_links_sample": []
+  },
+  "worldpop_license_text": "The WorldPop project aims to provide an open access archive of spatial\ndemographic datasets for Central and South America, Africa and Asia to\nsupport development, disaster response and health applications. The\nmethods used are designed with full open access and operational\napplication in mind, using transparent, fully documented and\npeer-reviewed methods to produce easily updatable maps with\naccompanying metadata and measures of uncertainty.\n\nhttp://www.worldpop.org.uk/\n\nWorldPop datasets are licensed under the Creative Commons Attribution\n4.0 International License\n\nhttps://creativecommons.org/licenses/by/4.0/\n\nAttribution 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law firm and\ndoes not provide legal services or legal advice. Distribution of\nCreative Commons public licenses does not create a lawyer-client or\nother relationship. Creative Commons makes its licenses and related\ninformation available on an \"as-is\" basis. Creative Commons gives no\nwarranties regarding its licenses, any material licensed under their\nterms and conditions, or any related information. Creative Commons\ndisclaims all liability for damages resulting from their use to the\nfullest extent possible.\n\nUsing Creative Commons Public Licenses\n\nCreative Commons public licenses provide a standard set of terms and\nconditions that creators and other rights holders may use to share\noriginal works of authorship and other material subject to copyright\nand certain other rights specified in the public license below. The\nfollowing considerations are for informational purposes only, are not\nexhaustive, and do not form part of our licenses.\n\n     Considerations for licensors: Our public licenses are\n     intended for use by those authorized to give the public\n     permission to use material in ways otherwise restricted by\n     copyright and certain other rights. Our licenses are\n     irrevocable. Licensors s"
+}

@@ -1,0 +1,643 @@
+{
+  "audit_timestamp_utc": "2026-12-01T14:26:43.275941+00:00",
+  "salatiga_relation_id": 9686812,
+  "salatiga_area_id": 3609686812,
+  "kecamatan_boundaries": {
+    "Argomulyo": {
+      "ok": false,
+      "raw": {
+        "ok": true,
+        "status": 200,
+        "url": "https://nominatim.openstreetmap.org/search?q=Kecamatan+Argomulyo%2C+Salatiga%2C+Jawa+Tengah%2C+Indonesia&format=jsonv2&extratags=1&limit=3",
+        "data": [
+          {
+            "place_id": 32610395,
+            "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+            "osm_type": "way",
+            "osm_id": 304934967,
+            "lat": "-7.3557271",
+            "lon": "110.5054457",
+            "category": "office",
+            "type": "government",
+            "place_rank": 30,
+            "importance": 5.218051422899241e-05,
+            "addresstype": "office",
+            "name": "Kantor Kecamatan Argomulyo",
+            "display_name": "Kantor Kecamatan Argomulyo, Km 1, Jalan Argosari, Jetak Wetan, Salatiga, Kabupaten Semarang, Jawa Tengah, 50735, Indonesia",
+            "extratags": {
+              "symbol": "33.73.03",
+              "building": "yes",
+              "government": "yes",
+              "contact:phone": "+62 298 323055",
+              "service_times": "Mo,We 07:00-15:30, Fr 07:00-11:00"
+            },
+            "boundingbox": [
+              "-7.3557886",
+              "-7.3556656",
+              "110.5052967",
+              "110.5055947"
+            ]
+          },
+          {
+            "place_id": 32711630,
+            "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+            "osm_type": "way",
+            "osm_id": 304934963,
+            "lat": "-7.3554855",
+            "lon": "110.5052132",
+            "category": "office",
+            "type": "religion",
+            "place_rank": 30,
+            "importance": 5.218051422899241e-05,
+            "addresstype": "office",
+            "name": "KUA Kecamatan Argomulyo",
+            "display_name": "KUA Kecamatan Argomulyo, Km 1, Jalan Argosari, Jetak Wetan, Salatiga, Kabupaten Semarang, Jawa Tengah, 50735, Indonesia",
+            "extratags": {
+              "building": "yes",
+              "contact:phone": "+62 298 315545"
+            },
+            "boundingbox": [
+              "-7.3555268",
+              "-7.3554442",
+              "110.5051673",
+              "110.5052590"
+            ]
+          }
+        ]
+      }
+    },
+    "Sidomukti": {
+      "ok": false,
+      "raw": {
+        "ok": true,
+        "status": 200,
+        "url": "https://nominatim.openstreetmap.org/search?q=Kecamatan+Sidomukti%2C+Salatiga%2C+Jawa+Tengah%2C+Indonesia&format=jsonv2&extratags=1&limit=3",
+        "data": [
+          {
+            "place_id": 32258610,
+            "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+            "osm_type": "way",
+            "osm_id": 304934968,
+            "lat": "-7.3476472",
+            "lon": "110.4897254",
+            "category": "office",
+            "type": "government",
+            "place_rank": 30,
+            "importance": 5.218051422899241e-05,
+            "addresstype": "office",
+            "name": "Kantor Kecamatan Sidomukti",
+            "display_name": "Kantor Kecamatan Sidomukti, 116A, Jalan Hasanuddin, Bendosari, Sidomukti, Salatiga, Jawa Tengah, 50721, Indonesia",
+            "extratags": {
+              "symbol": "33.73.04",
+              "building": "office",
+              "government": "administrative",
+              "contact:phone": "+62-298-325280",
+              "service_times": "Mo-Th 07:00-15:30, Fr 07:00-11:00"
+            },
+            "boundingbox": [
+              "-7.3477719",
+              "-7.3475329",
+              "110.4895620",
+              "110.4899041"
+            ]
+          },
+          {
+            "place_id": 32322777,
+            "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+            "osm_type": "way",
+            "osm_id": 298232064,
+            "lat": "-7.3480863",
+            "lon": "110.4891553",
+            "category": "building",
+            "type": "office",
+            "place_rank": 30,
+            "importance": 5.218051422899241e-05,
+            "addresstype": "building",
+            "name": "KUA Kecamatan Sidomukti",
+            "display_name": "KUA Kecamatan Sidomukti, 116B, Jalan Hasanuddin, Bendosari, Sidomukti, Salatiga, Jawa Tengah, 50721, Indonesia",
+            "extratags": {
+              "contact:phone": "+62-298-312563",
+              "service_times": "Mo-Fr 08:00-15:00"
+            },
+            "boundingbox": [
+              "-7.3481138",
+              "-7.3480588",
+              "110.4891189",
+              "110.4891917"
+            ]
+          }
+        ]
+      }
+    },
+    "Sidorejo": {
+      "ok": false,
+      "raw": {
+        "ok": true,
+        "status": 200,
+        "url": "https://nominatim.openstreetmap.org/search?q=Kecamatan+Sidorejo%2C+Salatiga%2C+Jawa+Tengah%2C+Indonesia&format=jsonv2&extratags=1&limit=3",
+        "data": [
+          {
+            "place_id": 32700887,
+            "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+            "osm_type": "way",
+            "osm_id": 516666218,
+            "lat": "-7.3077152",
+            "lon": "110.4942566",
+            "category": "office",
+            "type": "government",
+            "place_rank": 30,
+            "importance": 5.218051422899241e-05,
+            "addresstype": "office",
+            "name": "Kantor Kecamatan Sidorejo",
+            "display_name": "Kantor Kecamatan Sidorejo, Jalan Ki Penjawi, Sarirejo, Bancaan Barat, Salatiga, Jawa Tengah, 50714, Indonesia",
+            "extratags": {
+              "building": "public",
+              "government": "administrative"
+            },
+            "boundingbox": [
+              "-7.3078283",
+              "-7.3076062",
+              "110.4941105",
+              "110.4943975"
+            ]
+          },
+          {
+            "place_id": 32672725,
+            "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+            "osm_type": "way",
+            "osm_id": 298232068,
+            "lat": "-7.3079760",
+            "lon": "110.4944754",
+            "category": "office",
+            "type": "religion",
+            "place_rank": 30,
+            "importance": 5.218051422899241e-05,
+            "addresstype": "office",
+            "name": "KUA Kecamatan Sidorejo",
+            "display_name": "KUA Kecamatan Sidorejo, 15, Jalan Ki Penjawi, Sarirejo, Bancaan Barat, Salatiga, Jawa Tengah, 50714, Indonesia",
+            "extratags": {
+              "building": "office",
+              "contact:phone": "+62 298 313879"
+            },
+            "boundingbox": [
+              "-7.3080347",
+              "-7.3079174",
+              "110.4944193",
+              "110.4945314"
+            ]
+          }
+        ]
+      }
+    },
+    "Tingkir": {
+      "ok": false,
+      "raw": {
+        "ok": true,
+        "status": 200,
+        "url": "https://nominatim.openstreetmap.org/search?q=Kecamatan+Tingkir%2C+Salatiga%2C+Jawa+Tengah%2C+Indonesia&format=jsonv2&extratags=1&limit=3",
+        "data": [
+          {
+            "place_id": 32316549,
+            "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+            "osm_type": "way",
+            "osm_id": 298232094,
+            "lat": "-7.3376661",
+            "lon": "110.5183947",
+            "category": "office",
+            "type": "government",
+            "place_rank": 30,
+            "importance": 5.218051422899241e-05,
+            "addresstype": "office",
+            "name": "Kantor Kecamatan Tingkir",
+            "display_name": "Kantor Kecamatan Tingkir, 37, Jalan Marditomo, Druju, Tingkir, Salatiga, Jawa Tengah, 50744, Indonesia",
+            "extratags": {
+              "symbol": "33.73.02",
+              "building": "public",
+              "government": "administrative",
+              "contact:phone": "+62 298 324405",
+              "service_times": "Mo-Th 07:00-15:30, Fr 07:00-11:00"
+            },
+            "boundingbox": [
+              "-7.3378527",
+              "-7.3374796",
+              "110.5183120",
+              "110.5184773"
+            ]
+          },
+          {
+            "place_id": 32348957,
+            "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+            "osm_type": "way",
+            "osm_id": 304934966,
+            "lat": "-7.3383552",
+            "lon": "110.5186305",
+            "category": "office",
+            "type": "religion",
+            "place_rank": 30,
+            "importance": 5.218051422899241e-05,
+            "addresstype": "office",
+            "name": "Kantor Urusan Agama Kecamatan Tingkir",
+            "display_name": "Kantor Urusan Agama Kecamatan Tingkir, 37, Jalan Marditomo, Druju, Tingkir, Salatiga, Jawa Tengah, 50744, Indonesia",
+            "extratags": {
+              "building": "yes",
+              "contact:phone": "+62 298 325094",
+              "service_times": "Senin - Kamis (07.00 - 15.30 WIB) , Jum'at (07.00 - 11.00 WIB)"
+            },
+            "boundingbox": [
+              "-7.3384303",
+              "-7.3382955",
+              "110.5185655",
+              "110.5186990"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "osm_poi_audit": {
+    "ok": true,
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "osm3s_timestamp": "2026-12-01T14:26:22Z",
+    "total_elements_including_dept_and_marketplace": 121,
+    "total_unique_primary_commercial_pois": 108,
+    "missing_coord_count": 0,
+    "geometry_type_counts_primary": {
+      "node": 92,
+      "way": 16
+    },
+    "raw_tag_counts": {
+      "amenity=marketplace": 12,
+      "shop=convenience": 23,
+      "amenity=restaurant": 41,
+      "amenity=fast_food": 12,
+      "shop=supermarket": 4,
+      "amenity=food_court": 4,
+      "amenity=cafe": 20,
+      "shop=department_store": 1,
+      "shop=coffee": 1,
+      "shop=mall": 3
+    },
+    "category_counts_primary": {
+      "minimarket_supermarket": 27,
+      "restaurant_food": 57,
+      "coffee_shop_cafe": 21,
+      "shopping_mall": 3
+    },
+    "multi_category_overlap_count": 0,
+    "multi_category_overlaps": [],
+    "multi_tag_same_category_count": 0,
+    "multi_tag_same_category": [],
+    "missing_name_by_category": {
+      "restaurant_food": 2,
+      "coffee_shop_cafe": 1
+    },
+    "has_opening_hours_by_category": {
+      "coffee_shop_cafe": 5,
+      "restaurant_food": 9,
+      "minimarket_supermarket": 4,
+      "shopping_mall": 2
+    },
+    "has_brand_by_category": {
+      "minimarket_supermarket": 15,
+      "restaurant_food": 3,
+      "coffee_shop_cafe": 2
+    },
+    "has_addr_by_category": {
+      "restaurant_food": 23,
+      "minimarket_supermarket": 10,
+      "coffee_shop_cafe": 8,
+      "shopping_mall": 1
+    },
+    "exact_coord_duplicates_lt_1m_count": 0,
+    "exact_coord_duplicates": [],
+    "near_duplicates_same_name_le_50m_count": 0,
+    "near_duplicates_same_name": [],
+    "near_node_way_same_cat_le_30m_count": 1,
+    "near_node_way_same_cat": [
+      {
+        "a": "node/6673701742 (BakSen Sinode)",
+        "b": "way/709896157 (Food Court Sinode)",
+        "shared_cat": [
+          "restaurant_food"
+        ],
+        "dist_m": 3.62
+      }
+    ],
+    "mall_dept_marketplace_items": [
+      {
+        "osm": "node/1743994590",
+        "name": "Kios Buah Salatiga",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3330901,
+        "lon": 110.5051
+      },
+      {
+        "osm": "node/3446720742",
+        "name": "Pasar Banyuputih",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3194158,
+        "lon": 110.4853999
+      },
+      {
+        "osm": "node/5806974564",
+        "name": "Roma",
+        "shop": "department_store",
+        "amenity": null,
+        "lat": -7.3296541,
+        "lon": 110.5045453
+      },
+      {
+        "osm": "way/162541885",
+        "name": "Mall Ramayana",
+        "shop": "mall",
+        "amenity": null,
+        "lat": -7.3250291,
+        "lon": 110.5056352
+      },
+      {
+        "osm": "way/297302835",
+        "name": "Pasaraya 1 Salatiga",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3300511,
+        "lon": 110.5051984
+      },
+      {
+        "osm": "way/297302862",
+        "name": "Pasar Eks Hasil",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3295383,
+        "lon": 110.5050997
+      },
+      {
+        "osm": "way/297302866",
+        "name": "Shopping Center",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3269264,
+        "lon": 110.5049982
+      },
+      {
+        "osm": "way/297303008",
+        "name": "Pasar Blauran",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3274826,
+        "lon": 110.5074537
+      },
+      {
+        "osm": "way/297303047",
+        "name": "Pasaraya 2 Salatiga",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3284849,
+        "lon": 110.5048638
+      },
+      {
+        "osm": "way/298733598",
+        "name": "Pasar Rejosari",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3370387,
+        "lon": 110.4982472
+      },
+      {
+        "osm": "way/328930651",
+        "name": "Pasar Loak",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3263729,
+        "lon": 110.505533
+      },
+      {
+        "osm": "way/409973146",
+        "name": "Pasar Jetis",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.321956,
+        "lon": 110.4962112
+      },
+      {
+        "osm": "way/782554438",
+        "name": "Pasar Blauran II",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3283554,
+        "lon": 110.5070373
+      },
+      {
+        "osm": "way/948253504",
+        "name": "Aneka Jaya",
+        "shop": "mall",
+        "amenity": null,
+        "lat": -7.3205344,
+        "lon": 110.4933642
+      },
+      {
+        "osm": "way/1338607113",
+        "name": "Luwes Swalayan Salatiga",
+        "shop": "mall",
+        "amenity": null,
+        "lat": -7.3436239,
+        "lon": 110.5096935
+      },
+      {
+        "osm": "way/1417955863",
+        "name": "Pasar Noborejo",
+        "shop": null,
+        "amenity": "marketplace",
+        "lat": -7.3844182,
+        "lon": 110.5145619
+      }
+    ]
+  },
+  "osm_per_kecamatan": {
+    "Argomulyo": {
+      "ok": false,
+      "error": "Relation ID kecamatan tidak tersedia"
+    },
+    "Sidomukti": {
+      "ok": false,
+      "error": "Relation ID kecamatan tidak tersedia"
+    },
+    "Sidorejo": {
+      "ok": false,
+      "error": "Relation ID kecamatan tidak tersedia"
+    },
+    "Tingkir": {
+      "ok": false,
+      "error": "Relation ID kecamatan tidak tersedia"
+    }
+  },
+  "osm_buildings_count": {
+    "ok": true,
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "status": 200,
+    "data": {
+      "version": 0.6,
+      "generator": "Overpass API 0.7.62.11 87bfad18",
+      "osm3s": {
+        "timestamp_osm_base": "2026-12-01T14:27:22Z",
+        "timestamp_areas_base": "2026-12-01T10:39:01Z",
+        "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      },
+      "elements": [
+        {
+          "type": "count",
+          "id": 0,
+          "tags": {
+            "nodes": "0",
+            "ways": "18073",
+            "relations": "3",
+            "areas": "0",
+            "total": "18076"
+          }
+        }
+      ]
+    }
+  },
+  "osm_highways_count": {
+    "ok": true,
+    "endpoint": "https://z.overpass-api.de/api/interpreter",
+    "status": 200,
+    "data": {
+      "version": 0.6,
+      "generator": "Overpass API 0.7.62.11 87bfad18",
+      "osm3s": {
+        "timestamp_osm_base": "2026-12-01T14:28:24Z",
+        "timestamp_areas_base": "2026-12-01T10:39:01Z",
+        "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+      },
+      "elements": [
+        {
+          "type": "count",
+          "id": 0,
+          "tags": {
+            "nodes": "0",
+            "ways": "5297",
+            "relations": "0",
+            "areas": "0",
+            "total": "5297"
+          }
+        }
+      ]
+    }
+  },
+  "worldpop_r2025a_metadata": {
+    "G2_CN_POP_R25A_100m": {
+      "ok": true,
+      "count": 16,
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030"
+      ],
+      "record_2025": {
+        "id": "73823",
+        "title": "Indonesia - Spatial Distribution of Population",
+        "desc": "Estimates of 2025, total number of people per grid-cell. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are number of people per pixel. The mapping approach is Random Forest-based dasymetric redistribution.More information can be found in the Release Statement.&nbsp;Disclaimer:The dataset currently represents an alpha version (R2025A) product and may change over the coming year as improvements are made.",
+        "doi": "10.5258/SOTON/WP00839",
+        "date": "2025-09-01",
+        "popyear": "2025",
+        "citation": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. 2025 Constrained estimates of 2015-2030 total number of people per grid square at a resolution of 3 arc (approximately 100m at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00839",
+        "data_file": "GIS/Population/Global_2015_2030/R2025A/2025/IDN/v1/100m/constrained/idn_pop_2025_CN_100m_R2025A_v1.tif",
+        "archive": "N",
+        "public": "Y",
+        "source": "WorldPop, University of Southampton, UK",
+        "data_format": "Geotiff",
+        "author_email": "info@worldpop.org",
+        "author_name": "WorldPop",
+        "maintainer_name": "WorldPop",
+        "maintainer_email": "info@worldpop.org",
+        "project": "Population Counts",
+        "category": "Individual countries 2015-2030 ( 100m resolution ) R2025A v1",
+        "gtype": "Population",
+        "continent": "Asia",
+        "country": "Indonesia",
+        "iso3": "IDN",
+        "files": [
+          "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/IDN/v1/100m/constrained/idn_pop_2025_CN_100m_R2025A_v1.tif"
+        ],
+        "url_img": "https://hub.worldpop.org/tabs/gdata/img/73823/idn_population_2024_CN_100m_R2025A_v1_Image.png",
+        "organisation": "WorldPop, University of Southampton, UK, hub.worldpop.org",
+        "license": "https://hub.worldpop.org/data/licence.txt",
+        "url_summary": "https://hub.worldpop.org/geodata/summary?id=73823"
+      }
+    },
+    "G2_CN_POP_R25A_1km": {
+      "ok": true,
+      "count": 16,
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030"
+      ],
+      "record_2025": {
+        "id": "77695",
+        "title": "Indonesia - Spatial Distribution of Population",
+        "desc": "Estimates of 2025, total number of people per grid-cell. The dataset is available to download in Geotiff format at a resolution of 30 arc (approximately 1km at the equator). The projection is Geographic Coordinate System, WGS84. The units are number of people per pixel. The mapping approach is Random Forest-based dasymetric redistribution.More information can be found in the Release Statement.&nbsp;Disclaimer:The dataset currently represents an alpha version (R2025A) product and may change over the coming year as improvements are made.",
+        "doi": "10.5258/SOTON/WP00840",
+        "date": "2025-09-01",
+        "popyear": "2025",
+        "citation": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. 2025 Constrained estimates of 2015-2030 total number of people per grid square at a resolution of 30 arc (approximately 1km at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00840",
+        "data_file": "GIS/Population/Global_2015_2030/R2025A/2025/IDN/v1/1km_ua/constrained/idn_pop_2025_CN_1km_R2025A_UA_v1.tif",
+        "archive": "N",
+        "public": "Y",
+        "source": "WorldPop, University of Southampton, UK",
+        "data_format": "Geotiff",
+        "author_email": "info@worldpop.org",
+        "author_name": "WorldPop",
+        "maintainer_name": "WorldPop",
+        "maintainer_email": "info@worldpop.org",
+        "project": "Population Counts",
+        "category": "Individual countries 2015-2030 ( 1km resolution ) R2025A v1",
+        "gtype": "Population",
+        "continent": "Asia",
+        "country": "Indonesia",
+        "iso3": "IDN",
+        "files": [
+          "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/IDN/v1/1km_ua/constrained/idn_pop_2025_CN_1km_R2025A_UA_v1.tif"
+        ],
+        "url_img": "https://hub.worldpop.org/tabs/gdata/img/77695/idn_pop_CN_1km_R2025A_v1_Image.png",
+        "organisation": "WorldPop, University of Southampton, UK, hub.worldpop.org",
+        "license": "https://hub.worldpop.org/data/licence.txt",
+        "url_summary": "https://hub.worldpop.org/geodata/summary?id=77695"
+      }
+    },
+    "G2_UC_POP_R24B_100m": {
+      "ok": true,
+      "count": 0,
+      "years": [],
+      "record_2025": null
+    }
+  }
+}
