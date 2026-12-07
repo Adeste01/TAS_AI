@@ -1,0 +1,5 @@
+cluster_id,cluster_label,jumlah_sel,pangsa_sel_pct,total_poi,pangsa_poi_pct,mean_poi_density,median_poi_density,mean_poi_diversity,total_pop_2025,pangsa_pop_pct,mean_pop_density,median_pop_density,mean_building_density,mean_built_up_ratio,mean_road_density,distribusi_kecamatan
+0,K0: Pinggiran Kepadatan Rendah,143,59.58,0,0.0,0.0,0.0,0.0,64445.2,31.78,2030.1,1699.5,22.6,0.0036,9.01,"Argomulyo: 52, Sidorejo: 40, Tingkir: 30, Sidomukti: 21"
+1,K1: Permukiman Padat Tanpa POI Terpetakan,59,24.58,0,0.0,0.0,0.0,0.0,73276.4,36.14,5426.5,5213.2,741.7,0.0822,17.57,"Argomulyo: 27, Sidomukti: 14, Tingkir: 9, Sidorejo: 9"
+2,K2: Aktivitas Komersial Sedang,24,10.0,30,27.78,5.178,4.0,1.08,32923.5,16.24,5539.0,5464.1,636.3,0.0751,16.73,"Sidorejo: 11, Sidomukti: 6, Argomulyo: 4, Tingkir: 3"
+3,K3: Konsentrasi Komersial Tinggi (Hotspot),14,5.83,78,72.22,22.286,18.0,2.36,32128.5,15.84,9179.6,9410.6,1162.3,0.173,21.55,"Sidorejo: 8, Tingkir: 3, Sidomukti: 2, Argomulyo: 1"
