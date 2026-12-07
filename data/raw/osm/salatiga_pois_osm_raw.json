@@ -1,0 +1,1750 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T15:01:06Z",
+    "timestamp_areas_base": "2026-12-01T10:39:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1743994590,
+  "lat": -7.3330901,
+  "lon": 110.5051000,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Jenderal Achmad Yani",
+    "amenity": "marketplace",
+    "name": "Kios Buah Salatiga"
+  }
+},
+{
+  "type": "node",
+  "id": 1920070983,
+  "lat": -7.3192237,
+  "lon": 110.4986077,
+  "tags": {
+    "brand": "Alfamart",
+    "brand:wikidata": "Q23745600",
+    "brand:wikipedia": "id:Alfamart",
+    "name": "Alfamart",
+    "operator": "PT Sumber Alfaria Trijaya,Tbk",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "toilets:unisex": "yes",
+    "website": "https://alfamart.co.id"
+  }
+},
+{
+  "type": "node",
+  "id": 1923738567,
+  "lat": -7.3212333,
+  "lon": 110.4998496,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "42",
+    "addr:street": "Jalan Diponegoro",
+    "amenity": "restaurant",
+    "name": "Yege Steak Keboen",
+    "phone": "+62 81904999800"
+  }
+},
+{
+  "type": "node",
+  "id": 2997187722,
+  "lat": -7.3420493,
+  "lon": 110.5095946,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jl. Jenderal Sudirman",
+    "amenity": "fast_food",
+    "cuisine": "regional",
+    "name": "Bebek goreng ABC"
+  }
+},
+{
+  "type": "node",
+  "id": 3011735395,
+  "lat": -7.3318241,
+  "lon": 110.4976029,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "regional",
+    "name": "Bebek Goreng Pak Slamet"
+  }
+},
+{
+  "type": "node",
+  "id": 3011753492,
+  "lat": -7.3274199,
+  "lon": 110.5047424,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Jenderal Sudirman",
+    "amenity": "fast_food",
+    "cuisine": "regional",
+    "delivery": "no",
+    "name": "Sate sapi suruh",
+    "smoking": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3011764531,
+  "lat": -7.3280749,
+  "lon": 110.5043465,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Jenderal Sudirman",
+    "name": "ADA BARU",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 3357511781,
+  "lat": -7.3228332,
+  "lon": 110.5013223,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Diponegoro",
+    "alt_name": "Kentucky Fried Chicken",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:wikidata": "Q524757",
+    "brand:wikipedia": "en:KFC",
+    "cuisine": "chicken",
+    "delivery": "yes",
+    "name": "KFC",
+    "smoking": "no",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3357511782,
+  "lat": -7.3245078,
+  "lon": 110.5045789,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Pattimura",
+    "amenity": "restaurant",
+    "cuisine": "international",
+    "name": "Star Steak"
+  }
+},
+{
+  "type": "node",
+  "id": 3446720742,
+  "lat": -7.3194158,
+  "lon": 110.4853999,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Imam Bonjol",
+    "amenity": "marketplace",
+    "name": "Pasar Banyuputih"
+  }
+},
+{
+  "type": "node",
+  "id": 3524606605,
+  "lat": -7.3267509,
+  "lon": 110.5027016,
+  "tags": {
+    "amenity": "food_court",
+    "internet_access": "no",
+    "name": "Soto Kemuning"
+  }
+},
+{
+  "type": "node",
+  "id": 4236743389,
+  "lat": -7.3185484,
+  "lon": 110.4964467,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "77D",
+    "addr:postcode": "50711",
+    "addr:street": "Jalan Diponegoro",
+    "amenity": "cafe",
+    "cuisine": "american;burger;breakfast;chicken;coffee_shop;chinese;fish_and_chips;hot_dog;ice_cream;indonesian;international;korean;local;noodles;pancake;pasta;sandwich;sausage;tea",
+    "email": "neocafesalatiga@yahoo.com",
+    "internet_access": "wlan",
+    "name": "Neo Cafe & Coffee Shop",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "phone": "+62 298 316636"
+  }
+},
+{
+  "type": "node",
+  "id": 4306918794,
+  "lat": -7.3045757,
+  "lon": 110.4870661,
+  "tags": {
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "operator": "PT. Indomarco Prismatama",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4306919400,
+  "lat": -7.3100997,
+  "lon": 110.4905251,
+  "tags": {
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "operator": "PT. Indomarco Prismatama",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4306921019,
+  "lat": -7.3137840,
+  "lon": 110.4923675,
+  "tags": {
+    "name": "Mini Market",
+    "operator": "Indomaret",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 4331653629,
+  "lat": -7.3219193,
+  "lon": 110.4938286,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Mawar",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Warung Joglo Bu Rini"
+  }
+},
+{
+  "type": "node",
+  "id": 4383657500,
+  "lat": -7.3284345,
+  "lon": 110.5030423,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Soto Pojok"
+  }
+},
+{
+  "type": "node",
+  "id": 4457351593,
+  "lat": -7.3373669,
+  "lon": 110.4990125,
+  "tags": {
+    "addr:street": "Jalan Hasanuddin",
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "operator": "PT. Indomarco Prismatama",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4582140589,
+  "lat": -7.3386491,
+  "lon": 110.5075891,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 4717857789,
+  "lat": -7.3224483,
+  "lon": 110.4995198,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:postcode": "50714",
+    "addr:street": "Jalan Monginsidi",
+    "amenity": "cafe",
+    "name": "Cosmo cafe n shisa",
+    "name:en": "Cosmo cafe n shisa",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 5211642921,
+  "lat": -7.3191660,
+  "lon": 110.4970400,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "chicken",
+    "name": "OTI Fried Chicken"
+  }
+},
+{
+  "type": "node",
+  "id": 5518555022,
+  "lat": -7.3212823,
+  "lon": 110.4975767,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50714",
+    "addr:street": "Jalan Seruni",
+    "amenity": "cafe",
+    "cuisine": "sandwich;coffee_shop;asian;steak_house;chinese;american;indonesian;pasta;noodles;italian;fish_and_chips",
+    "name": "Kalimera"
+  }
+},
+{
+  "type": "node",
+  "id": 5755313341,
+  "lat": -7.3228078,
+  "lon": 110.4992524,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Kay Ramen",
+    "opening_hours": "11:00-22:00",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5755313342,
+  "lat": -7.3233976,
+  "lon": 110.4989736,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "chocolate",
+    "name": "Pasco Passion Of Chocolate",
+    "opening_hours": "09:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5755313343,
+  "lat": -7.3229009,
+  "lon": 110.4992180,
+  "tags": {
+    "amenity": "fast_food",
+    "name": "Makaroni Mewek"
+  }
+},
+{
+  "type": "node",
+  "id": 5755313345,
+  "lat": -7.3229941,
+  "lon": 110.4993483,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "19",
+    "addr:postcode": "50711",
+    "addr:street": "Jalan Monginsidi",
+    "amenity": "restaurant",
+    "cuisine": "regional;Ayang_Bakar;Ayam_Geprak",
+    "name": "Kantin Ratna",
+    "opening_hours": "09:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5755313346,
+  "lat": -7.3228335,
+  "lon": 110.4993981,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "steak_house",
+    "name": "KS Steak"
+  }
+},
+{
+  "type": "node",
+  "id": 5755313347,
+  "lat": -7.3229756,
+  "lon": 110.4991896,
+  "tags": {
+    "name": "Midway Store",
+    "operator": "Midway Store",
+    "payment:cash": "yes",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 5755313351,
+  "lat": -7.3231661,
+  "lon": 110.4991250,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "Bakso;Mie_Ayam",
+    "delivery": "no",
+    "drive_through": "no",
+    "name": "Warung Berkat 96"
+  }
+},
+{
+  "type": "node",
+  "id": 5761042482,
+  "lat": -7.3263318,
+  "lon": 110.5021366,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "name": "Picasso Pizza And Cafe Salatiga"
+  }
+},
+{
+  "type": "node",
+  "id": 5761042484,
+  "lat": -7.3255446,
+  "lon": 110.5027163,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese;ramen",
+    "name": "Oshi Ramen"
+  }
+},
+{
+  "type": "node",
+  "id": 5761088346,
+  "lat": -7.3240194,
+  "lon": 110.5047487,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional;bakso",
+    "name": "Bakso Desa"
+  }
+},
+{
+  "type": "node",
+  "id": 5761167689,
+  "lat": -7.3209239,
+  "lon": 110.5032778,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "21",
+    "addr:postcode": "50711",
+    "addr:street": "Jalan Yos Sudarso",
+    "name": "Inti Point",
+    "operator": "Inti Point",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 5761167690,
+  "lat": -7.3211747,
+  "lon": 110.5033598,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Burjo AA Thea"
+  }
+},
+{
+  "type": "node",
+  "id": 5761167691,
+  "lat": -7.3209970,
+  "lon": 110.5034971,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "Soto",
+    "name": "Soto Bening Boyolali Mbok Roes"
+  }
+},
+{
+  "type": "node",
+  "id": 5761937627,
+  "lat": -7.3077957,
+  "lon": 110.4952734,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "14",
+    "addr:postcode": "50714",
+    "addr:street": "Jalan Ki Penjawi",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Joglo Ki Penjawi",
+    "phone": "+62 298 327887"
+  }
+},
+{
+  "type": "node",
+  "id": 5761940638,
+  "lat": -7.3038137,
+  "lon": 110.4869014,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Soto Ayam Sate Kerang Pak No"
+  }
+},
+{
+  "type": "node",
+  "id": 5761940639,
+  "lat": -7.3035309,
+  "lon": 110.4862299,
+  "tags": {
+    "name": "Niki Wae",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 5766225301,
+  "lat": -7.3110744,
+  "lon": 110.4907551,
+  "tags": {
+    "brand": "Alfamart",
+    "brand:wikidata": "Q23745600",
+    "brand:wikipedia": "en:Alfamart",
+    "name": "Alfamart",
+    "operator": "PT Sumber Alfaria Trijaya,Tbk",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "toilets:unisex": "yes",
+    "website": "https://alfamart.co.id"
+  }
+},
+{
+  "type": "node",
+  "id": 5806974557,
+  "lat": -7.3267877,
+  "lon": 110.5052217,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "noodle;regional",
+    "name": "Mie Ayam Coba Rasa",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5806974564,
+  "lat": -7.3296541,
+  "lon": 110.5045453,
+  "tags": {
+    "name": "Roma",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 5806974569,
+  "lat": -7.3260529,
+  "lon": 110.5065694,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "16",
+    "addr:postcode": "50742",
+    "addr:street": "Jalan Buk Suling",
+    "fuel:lpg": "yes",
+    "name": "UD Rakyat",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 5847473523,
+  "lat": -7.3285560,
+  "lon": 110.5064070,
+  "tags": {
+    "addr:city": "Salatiga",
+    "name": "Jitu Toko",
+    "opening_hours": "Mo-Sa 08:30-17:00",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 5851303197,
+  "lat": -7.3656375,
+  "lon": 110.5143378,
+  "tags": {
+    "addr:city": "Salatiga",
+    "amenity": "restaurant",
+    "cuisine": "asian",
+    "name": "Teak tree Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 5863250391,
+  "lat": -7.3367399,
+  "lon": 110.4878874,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "burger;pizza",
+    "name": "Koinonia"
+  }
+},
+{
+  "type": "node",
+  "id": 5907768505,
+  "lat": -7.3284810,
+  "lon": 110.5088499,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "chicken",
+    "name": "Rocket Chicken",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5907768506,
+  "lat": -7.3281153,
+  "lon": 110.5088184,
+  "tags": {
+    "amenity": "fast_food",
+    "cuisine": "chicken",
+    "name": "Popeye",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5927779153,
+  "lat": -7.3044566,
+  "lon": 110.4980795,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50714",
+    "addr:street": "Jalan Ki Penjawi",
+    "amenity": "cafe",
+    "name": "MAYA KARAOKE",
+    "outdoor_seating": "yes",
+    "smoking": "separated"
+  }
+},
+{
+  "type": "node",
+  "id": 6511007288,
+  "lat": -7.3204861,
+  "lon": 110.4961987,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chicken",
+    "name": "The Prak",
+    "outdoor_seating": "yes",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "toilets:wheelchair": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6673644006,
+  "lat": -7.3228863,
+  "lon": 110.4983862,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jl. Cempaka IV",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Nasgor Babi Om Sobo"
+  }
+},
+{
+  "type": "node",
+  "id": 6673653928,
+  "lat": -7.3224653,
+  "lon": 110.5030077,
+  "tags": {
+    "amenity": "food_court",
+    "name": "Angkringan ing Sinode",
+    "name:jv": "Angkringan ing Sinode"
+  }
+},
+{
+  "type": "node",
+  "id": 6673701742,
+  "lat": -7.3221446,
+  "lon": 110.5023724,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese;indonesian;pork",
+    "name": "BakSen Sinode"
+  }
+},
+{
+  "type": "node",
+  "id": 6899632393,
+  "lat": -7.3325273,
+  "lon": 110.5073770,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "32",
+    "addr:street": "Jalan Kalipengging",
+    "amenity": "restaurant",
+    "cuisine": "chicken",
+    "name": "Kedai Ngangeni & Hot Platoo"
+  }
+},
+{
+  "type": "node",
+  "id": 7281317163,
+  "lat": -7.3144795,
+  "lon": 110.4992826,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50711",
+    "addr:street": "Kemiri Raya",
+    "amenity": "cafe",
+    "cuisine": "regional;coffee_shop;burger;chicken;asian;american;ice_cream",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "@storysalatiga",
+    "name": "Story Salatiga",
+    "opening_hours": "Mo-Su 09:00-02:00",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7281346163,
+  "lat": -7.3171228,
+  "lon": 110.4994780,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "5",
+    "addr:postcode": "50711",
+    "addr:street": "Kemiri 1",
+    "amenity": "cafe",
+    "cuisine": "regional;burger;coffee_shop;chicken;asian;american;ice_cream;international",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "@storysalatiga 1",
+    "name": "Story Salatiga Kemiri 1",
+    "opening_hours": "Mo-Su 09:00-02:00",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7372141565,
+  "lat": -7.3016447,
+  "lon": 110.4859805,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50715",
+    "addr:street": "Jalan Fatmawati",
+    "amenity": "restaurant",
+    "cuisine": "Soto_Ayam;Tahu_Campur",
+    "name": "Tahu Campur & Soto Ayam Mbak Siti",
+    "phone": "+62 815-4245-8264"
+  }
+},
+{
+  "type": "node",
+  "id": 7372141567,
+  "lat": -7.3054734,
+  "lon": 110.4881194,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50714",
+    "addr:street": "Jalan Diponegoro",
+    "amenity": "restaurant",
+    "cuisine": "Bakso",
+    "name": "Bakso Soka Roso",
+    "opening_hours": "Mo-Su 08:00-19:30",
+    "phone": "+62 298 322171"
+  }
+},
+{
+  "type": "node",
+  "id": 7372141568,
+  "lat": -7.3052854,
+  "lon": 110.4879071,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50714",
+    "addr:street": "Jalan Diponegoro",
+    "amenity": "restaurant",
+    "name": "Warteg Riski",
+    "opening_hours": "24/7",
+    "phone": "+62 899-6674-706"
+  }
+},
+{
+  "type": "node",
+  "id": 7372141569,
+  "lat": -7.3049781,
+  "lon": 110.4876885,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50714",
+    "addr:street": "Jalan Diponegoro",
+    "amenity": "restaurant",
+    "cuisine": "soto",
+    "name": "Soto Kuali Bu Mayah",
+    "opening_hours": "Mo-Su 06:00-15:00",
+    "phone": "+62 857-4063-8689"
+  }
+},
+{
+  "type": "node",
+  "id": 7372581370,
+  "lat": -7.3171192,
+  "lon": 110.4978027,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "17",
+    "addr:postcode": "50711",
+    "addr:street": "Jalan Cemara",
+    "amenity": "restaurant",
+    "cuisine": "chicken",
+    "name": "Ayam Geprak Bang Topan (Cemara Raya)",
+    "opening_hours": "Mo-Sa 10:00-22:30"
+  }
+},
+{
+  "type": "node",
+  "id": 9231759167,
+  "lat": -7.3307945,
+  "lon": 110.4783782,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Aulia Resto & Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 9231768340,
+  "lat": -7.3333782,
+  "lon": 110.4894382,
+  "tags": {
+    "name": "Bio Fresh Mart",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 9231780985,
+  "lat": -7.3353567,
+  "lon": 110.4885015,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Pinog Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 10197304520,
+  "lat": -7.2963066,
+  "lon": 110.5126465,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Joglo kembar"
+  }
+},
+{
+  "type": "node",
+  "id": 10835687701,
+  "lat": -7.3258760,
+  "lon": 110.5049562,
+  "tags": {
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "opening_hours": "07:00-22:00",
+    "operator": "PT. Indomarco Prismatama",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11030040313,
+  "lat": -7.3287283,
+  "lon": 110.5060386,
+  "tags": {
+    "name": "Prima Freshmart",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11036786284,
+  "lat": -7.3249345,
+  "lon": 110.5054519,
+  "tags": {
+    "alt_name": "Kentucky Fried Chicken",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:wikidata": "Q524757",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11040622786,
+  "lat": -7.3310599,
+  "lon": 110.4995076,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indonesian",
+    "name": "Soto Seger Hj. Fatimah"
+  }
+},
+{
+  "type": "node",
+  "id": 11047418393,
+  "lat": -7.3378106,
+  "lon": 110.5076461,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Paprika Resto"
+  }
+},
+{
+  "type": "node",
+  "id": 11047418394,
+  "lat": -7.3371299,
+  "lon": 110.5074553,
+  "tags": {
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "operator": "PT. Indomarco Prismatama",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com"
+  }
+},
+{
+  "type": "node",
+  "id": 11050318283,
+  "lat": -7.3246548,
+  "lon": 110.4991007,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Kopi Kenangan",
+    "name": "Kopi Kenangan"
+  }
+},
+{
+  "type": "node",
+  "id": 11050318284,
+  "lat": -7.3246931,
+  "lon": 110.4991382,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Mixue",
+    "brand:en": "MIXUEBINGCHENG",
+    "brand:wikidata": "Q107406476",
+    "brand:wikipedia": "zh:蜜雪冰城",
+    "brand:zh": "蜜雪冰城",
+    "cuisine": "ice_cream;bubble_tea",
+    "name": "Mixue",
+    "name:en": "Mixue",
+    "name:zh": "蜜雪冰城",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11509874788,
+  "lat": -7.3306800,
+  "lon": 110.4985708,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50721",
+    "addr:street": "Jl. Lap. Pancasila, Mangunsari, Sidomukti, Salatiga, Jawa Tengah",
+    "amenity": "cafe",
+    "name": "Hustle Kafe"
+  }
+},
+{
+  "type": "node",
+  "id": 11597676069,
+  "lat": -7.3424752,
+  "lon": 110.5097934,
+  "tags": {
+    "addr:housenumber": "274",
+    "addr:street": "Jalan Jenderal Sudirman",
+    "amenity": "restaurant",
+    "name": "Bakso ABC Sari Roso",
+    "phone": "+62 298 313280"
+  }
+},
+{
+  "type": "node",
+  "id": 11606457069,
+  "lat": -7.3293918,
+  "lon": 110.5030584,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Kofibrü"
+  }
+},
+{
+  "type": "node",
+  "id": 11606457070,
+  "lat": -7.3293609,
+  "lon": 110.5032764,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ayam Goreng & Bakar Joyo"
+  }
+},
+{
+  "type": "node",
+  "id": 11606622670,
+  "lat": -7.3335915,
+  "lon": 110.5033406,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Belikopi"
+  }
+},
+{
+  "type": "node",
+  "id": 11608933069,
+  "lat": -7.3241170,
+  "lon": 110.5091752,
+  "tags": {
+    "brand": "Alfamart",
+    "brand:wikidata": "Q23745600",
+    "name": "Alfamart",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "operator": "PT Sumber Alfaria Trijaya,Tbk",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "toilets:unisex": "yes",
+    "website": "https://alfamart.co.id"
+  }
+},
+{
+  "type": "node",
+  "id": 11608954269,
+  "lat": -7.3246458,
+  "lon": 110.5071074,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Odde Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 11612355869,
+  "lat": -7.3304645,
+  "lon": 110.5067350,
+  "tags": {
+    "name": "Rahayu",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11633960093,
+  "lat": -7.3345753,
+  "lon": 110.5181703,
+  "tags": {
+    "addr:city": "salatiga",
+    "addr:housenumber": "gang sardulo , macanan, rt/rw:02/02",
+    "addr:street": "salatiga",
+    "amenity": "fast_food",
+    "cuisine": "steak;steak_house",
+    "diet:chicken": "yes",
+    "diet:halal": "yes",
+    "diet:local": "yes",
+    "diet:meat": "yes",
+    "diet:organic": "yes",
+    "name": "RAJA STEAK SALATIGA",
+    "operator": "Bimo satrio",
+    "phone": "+6285600003020",
+    "website": "https://www.instagram.com/rajasteaksalatiga"
+  }
+},
+{
+  "type": "node",
+  "id": 11801697769,
+  "lat": -7.3180769,
+  "lon": 110.4966756,
+  "tags": {
+    "addr:street": "Jalan Diponegoro",
+    "amenity": "cafe",
+    "name": "Starbucks"
+  }
+},
+{
+  "type": "node",
+  "id": 11803984369,
+  "lat": -7.3290599,
+  "lon": 110.5050819,
+  "tags": {
+    "addr:housenumber": "17",
+    "addr:street": "Jalan Taman Pahlawan",
+    "name": "Toko Wulan",
+    "phone": "+62 298 313448",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11803986669,
+  "lat": -7.3292625,
+  "lon": 110.5051758,
+  "tags": {
+    "name": "Toko Sumber Rejeki",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11808533570,
+  "lat": -7.3554778,
+  "lon": 110.5153753,
+  "tags": {
+    "amenity": "cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 11813496069,
+  "lat": -7.3162629,
+  "lon": 110.5064916,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Rumah Makan Banyu Bening"
+  }
+},
+{
+  "type": "node",
+  "id": 11813499970,
+  "lat": -7.3023267,
+  "lon": 110.5106508,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Rumah Makan Mina Kencana"
+  }
+},
+{
+  "type": "node",
+  "id": 11816472925,
+  "lat": -7.3265772,
+  "lon": 110.5065111,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indonesian",
+    "name": "Nasi Goreng Pak Kimpul"
+  }
+},
+{
+  "type": "node",
+  "id": 12078155872,
+  "lat": -7.2970556,
+  "lon": 110.4756916,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 12486352175,
+  "lat": -7.3069143,
+  "lon": 110.4916259,
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:district": "Sidorejo",
+    "addr:housename": "Warung Es & Pempek Bu Ida",
+    "addr:housenumber": "104",
+    "addr:neighbourhood": "Rt 003 Rw 016",
+    "addr:postcode": "50714",
+    "addr:province": "Jawa Tengah",
+    "addr:street": "Jalan KH Ahmad Dahlan",
+    "addr:subdistrict": "Sidorejo Lor",
+    "addr:unit": "104",
+    "amenity": "restaurant",
+    "cuisine": "indonesian",
+    "name": "Warung Es & Pempek Bu Ida",
+    "opening_hours": "Mo-Sa 11:00-17:00",
+    "phone": "+62 85741419909"
+  }
+},
+{
+  "type": "node",
+  "id": 12819785473,
+  "lat": -7.3607857,
+  "lon": 110.4748866,
+  "tags": {
+    "name": "iKon Cafe",
+    "shop": "coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 13628895001,
+  "lat": -7.3130244,
+  "lon": 110.4761893,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indonesian",
+    "name": "Banyoe Angkringan"
+  }
+},
+{
+  "type": "node",
+  "id": 13738962101,
+  "lat": -7.3131860,
+  "lon": 110.4757159,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indonesian",
+    "name": "Dolan Sawah"
+  }
+},
+{
+  "type": "node",
+  "id": 13918881135,
+  "lat": -7.3438873,
+  "lon": 110.5097178,
+  "tags": {
+    "amenity": "food_court",
+    "name": "Food Gallery Luwes"
+  }
+},
+{
+  "type": "node",
+  "id": 13961498301,
+  "lat": -7.3160217,
+  "lon": 110.5030277,
+  "tags": {
+    "addr:housenumber": "45",
+    "addr:street": "Jl. Domas",
+    "amenity": "restaurant",
+    "contact:instagram": "holacafe.id",
+    "cuisine": "mexican",
+    "name": "Hola! Cafe"
+  }
+},
+{
+  "type": "way",
+  "id": 162541885,
+  "center": {
+    "lat": -7.3250291,
+    "lon": 110.5056352
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "4",
+    "name": "Mall Ramayana",
+    "opening_hours": "08:00-21:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 240891634,
+  "center": {
+    "lat": -7.3294562,
+    "lon": 110.4963106
+  },
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Cafe Ole"
+  }
+},
+{
+  "type": "way",
+  "id": 297302835,
+  "center": {
+    "lat": -7.3300511,
+    "lon": 110.5051984
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Jenderal Sudirman",
+    "amenity": "marketplace",
+    "building": "retail",
+    "name": "Pasaraya 1 Salatiga"
+  }
+},
+{
+  "type": "way",
+  "id": 297302862,
+  "center": {
+    "lat": -7.3295383,
+    "lon": 110.5050997
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "retail",
+    "name": "Pasar Eks Hasil"
+  }
+},
+{
+  "type": "way",
+  "id": 297302866,
+  "center": {
+    "lat": -7.3269264,
+    "lon": 110.5049982
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Jenderal Sudirman",
+    "amenity": "marketplace",
+    "building": "retail",
+    "building:levels": "2",
+    "max_level": "1",
+    "min_level": "0",
+    "name": "Shopping Center"
+  }
+},
+{
+  "type": "way",
+  "id": 297303008,
+  "center": {
+    "lat": -7.3274826,
+    "lon": 110.5074537
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50742",
+    "amenity": "marketplace",
+    "building": "retail",
+    "name": "Pasar Blauran",
+    "operator": "Pemerintah Kota Salatiga"
+  }
+},
+{
+  "type": "way",
+  "id": 297303047,
+  "center": {
+    "lat": -7.3284849,
+    "lon": 110.5048638
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Jenderal Sudirman",
+    "amenity": "marketplace",
+    "building": "retail",
+    "building:levels": "5",
+    "name": "Pasaraya 2 Salatiga"
+  }
+},
+{
+  "type": "way",
+  "id": 298733598,
+  "center": {
+    "lat": -7.3370387,
+    "lon": 110.4982472
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Veteran",
+    "alt_name": "Pasar Sapi",
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "Pasar Rejosari"
+  }
+},
+{
+  "type": "way",
+  "id": 328930651,
+  "center": {
+    "lat": -7.3263729,
+    "lon": 110.5055330
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Tembus Tamansari",
+    "amenity": "marketplace",
+    "building": "retail",
+    "name": "Pasar Loak"
+  }
+},
+{
+  "type": "way",
+  "id": 409973146,
+  "center": {
+    "lat": -7.3219560,
+    "lon": 110.4962112
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "description": "Pasar ini terletak tepat di wilayang bangjo jetis.",
+    "name": "Pasar Jetis"
+  }
+},
+{
+  "type": "way",
+  "id": 469595411,
+  "center": {
+    "lat": -7.3402436,
+    "lon": 110.4944555
+  },
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "western_food,_coffee,_local_food",
+    "name": "Coffee house prijaji"
+  }
+},
+{
+  "type": "way",
+  "id": 607368950,
+  "center": {
+    "lat": -7.3198758,
+    "lon": 110.4975943
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "59A",
+    "addr:postcode": "50711",
+    "addr:street": "Jalan Diponegoro",
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "brand:wikipedia": "en:Pizza Hut",
+    "building": "yes",
+    "cuisine": "pizza",
+    "delivery": "yes",
+    "drive_through": "no",
+    "name": "Pizza Hut",
+    "opening_hours": "10:00-23:00",
+    "operator": "Pizza Hut",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 608006258,
+  "center": {
+    "lat": -7.3261002,
+    "lon": 110.5009188
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "building": "retail",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "operator": "PT. Indomarco Prismatama",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com"
+  }
+},
+{
+  "type": "way",
+  "id": 608006259,
+  "center": {
+    "lat": -7.3262647,
+    "lon": 110.5010857
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "108",
+    "addr:postcode": "50711",
+    "addr:street": "Jalan Kartini",
+    "amenity": "restaurant",
+    "building": "retail",
+    "cuisine": "regional",
+    "name": "Hanna Resto",
+    "opening_hours": "09:00-22:00",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 620063247,
+  "center": {
+    "lat": -7.3308838,
+    "lon": 110.5098057
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan dr. Muwardi",
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "opening_hours": "24/7",
+    "operator": "PT. Indomarco Prismatama",
+    "payment:cash": "yes",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com"
+  }
+},
+{
+  "type": "way",
+  "id": 624623827,
+  "center": {
+    "lat": -7.3352979,
+    "lon": 110.5065818
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "backup_generator": "yes",
+    "brand": "Super Indo",
+    "brand:wikidata": "Q12518060",
+    "building": "retail",
+    "building:use": "retail",
+    "diet:halal": "yes",
+    "name": "Super Indo",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 625098531,
+  "center": {
+    "lat": -7.3294538,
+    "lon": 110.5007968
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:street": "Jalan Laksda. Adi Sucipto",
+    "brand": "Alfamart",
+    "brand:wikidata": "Q23745600",
+    "brand:wikipedia": "id:Alfamart",
+    "building": "retail",
+    "building:use": "retail",
+    "name": "Alfamart",
+    "operator": "PT Sumber Alfaria Trijaya,Tbk",
+    "payment:cash": "yes",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "toilets:unisex": "yes",
+    "website": "https://alfamart.co.id"
+  }
+},
+{
+  "type": "way",
+  "id": 709896157,
+  "center": {
+    "lat": -7.3221485,
+    "lon": 110.5023398
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "8",
+    "addr:street": "Jalan Dr. Sumardi",
+    "amenity": "food_court",
+    "building": "yes",
+    "name": "Food Court Sinode"
+  }
+},
+{
+  "type": "way",
+  "id": 722189017,
+  "center": {
+    "lat": -7.3367032,
+    "lon": 110.4971953
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50724",
+    "addr:street": "Jalan Hasanuddin",
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "building": "yes",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "operator": "PT. Indomarco Prismatama",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com"
+  }
+},
+{
+  "type": "way",
+  "id": 782554438,
+  "center": {
+    "lat": -7.3283554,
+    "lon": 110.5070373
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:postcode": "50742",
+    "addr:street": "Jalan Taman Pahlawan",
+    "amenity": "marketplace",
+    "building": "retail",
+    "name": "Pasar Blauran II",
+    "operator": "Pemerintah Kota Salatiga"
+  }
+},
+{
+  "type": "way",
+  "id": 902676512,
+  "center": {
+    "lat": -7.3251950,
+    "lon": 110.4997975
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:housenumber": "PR 9",
+    "addr:postcode": "50711",
+    "addr:street": "Jalan Kartini",
+    "brand": "Alfamidi",
+    "brand:wikidata": "Q12471462",
+    "brand:wikipedia": "id:Alfamidi",
+    "building": "yes",
+    "name": "Alfamidi",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "way",
+  "id": 948253504,
+  "center": {
+    "lat": -7.3205344,
+    "lon": 110.4933642
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "Aneka Jaya",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 952382266,
+  "center": {
+    "lat": -7.3390891,
+    "lon": 110.5084042
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "brand": "Indomaret",
+    "brand:wikidata": "Q4262825",
+    "brand:wikipedia": "id:Indomaret",
+    "building": "yes",
+    "name": "Indomaret",
+    "name:en": "Indomaret",
+    "name:id": "Indomaret",
+    "name:ja": "インドマレット",
+    "operator": "PT. Indomarco Prismatama",
+    "shop": "convenience",
+    "toilets": "yes",
+    "toilets:access": "permissive",
+    "website": "https://www.klikindomaret.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1085080939,
+  "center": {
+    "lat": -7.3430028,
+    "lon": 110.5112760
+  },
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Singkong Keju D-9 Salatiga"
+  }
+},
+{
+  "type": "way",
+  "id": 1338607113,
+  "center": {
+    "lat": -7.3436239,
+    "lon": 110.5096935
+  },
+  "tags": {
+    "addr:city": "Salatiga",
+    "addr:district": "Argomulyo",
+    "addr:housenumber": "278",
+    "addr:province": "Jawa Tengah",
+    "addr:street": "Jalan Jenderal Sudirman",
+    "addr:subdistrict": "Ledok",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "layer": "1",
+    "name": "Luwes Swalayan Salatiga",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "operator": "Luwes Group",
+    "shop": "mall",
+    "website": "https://luwes.co.id/luwes-salatiga/"
+  }
+},
+{
+  "type": "way",
+  "id": 1417955863,
+  "center": {
+    "lat": -7.3844182,
+    "lon": 110.5145619
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Pasar Noborejo"
+  }
+}
+
+  ]
+}
