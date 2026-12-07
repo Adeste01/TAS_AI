@@ -1,0 +1,92 @@
+{
+  "stage": "Stage 3 - Raw Data Acquisition",
+  "started_utc": "2026-12-01T15:00:59.249282+00:00",
+  "datasets": {
+    "osm_salatiga_boundary": {
+      "source": "OpenStreetMap Overpass API (relation/9686812, admin_level=5)",
+      "license": "ODbL 1.0",
+      "ok": true,
+      "skipped_existing": false,
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "status": 200,
+      "path": "data\\raw\\osm\\salatiga_boundary_osm_raw.json",
+      "size_bytes": 66339,
+      "element_count": 1,
+      "osm3s_timestamp": "2026-12-01T15:00:06Z",
+      "sha256": "08acc71a53fd9c8403957a23d3052630fbb5e894208d44ee023928fb4a35f685",
+      "acquired_utc": "2026-12-01T15:01:34.939441+00:00"
+    },
+    "osm_salatiga_pois": {
+      "source": "OpenStreetMap Overpass API (area 3609686812)",
+      "license": "ODbL 1.0",
+      "ok": true,
+      "skipped_existing": false,
+      "endpoint": "https://z.overpass-api.de/api/interpreter",
+      "status": 200,
+      "path": "data\\raw\\osm\\salatiga_pois_osm_raw.json",
+      "size_bytes": 35931,
+      "element_count": 121,
+      "osm3s_timestamp": "2026-12-01T15:01:06Z",
+      "sha256": "3f1e7efdb3e413863d22d5d514791f07bc89cd9be6c00eb050b12b868a7fbe12",
+      "acquired_utc": "2026-12-01T15:02:41.949303+00:00"
+    },
+    "osm_salatiga_buildings": {
+      "source": "OpenStreetMap Overpass API (building footprints, area 3609686812)",
+      "license": "ODbL 1.0",
+      "ok": true,
+      "skipped_existing": false,
+      "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+      "status": 200,
+      "path": "data\\raw\\osm\\salatiga_buildings_osm_raw.json",
+      "size_bytes": 10484882,
+      "element_count": 18076,
+      "osm3s_timestamp": "2026-12-01T15:02:06Z",
+      "sha256": "bc870616dab03c966530dde389d80b603c467adca321d4f874cde00e070290d2",
+      "acquired_utc": "2026-12-01T15:04:00.309275+00:00"
+    },
+    "osm_salatiga_roads": {
+      "source": "OpenStreetMap Overpass API (highway network, area 3609686812)",
+      "license": "ODbL 1.0",
+      "ok": true,
+      "skipped_existing": false,
+      "endpoint": "https://lz4.overpass-api.de/api/interpreter",
+      "status": 200,
+      "path": "data\\raw\\osm\\salatiga_roads_osm_raw.json",
+      "size_bytes": 3881630,
+      "element_count": 5297,
+      "osm3s_timestamp": "2026-12-01T15:03:06Z",
+      "sha256": "e667ff0184f994a19f764320972dcd09c02e3fa316c1dc7bcd472b239e227957",
+      "acquired_utc": "2026-12-01T15:04:57.134470+00:00"
+    },
+    "gadm41_idn_adm3": {
+      "source": "GADM v4.1 (University of California, Davis)",
+      "license": "Free for academic and non-commercial use (https://gadm.org/license.html)",
+      "ok": true,
+      "skipped_existing": false,
+      "status": 200,
+      "url": "https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_IDN_3.json.zip",
+      "path": "data\\raw\\gadm\\gadm41_IDN_3.json.zip",
+      "size_bytes": 2818969,
+      "last_modified": "Wed, 20 Jul 2022 15:00:44 GMT",
+      "sha256": "06f37e41dc662a2665e0992a5b23ee1274e94a7a9e67bd330f67e74225673499",
+      "acquired_utc": "2026-12-01T15:04:59.607633+00:00"
+    },
+    "worldpop_2025_idn_100m": {
+      "source": "WorldPop Global Demographic Data Project (R2025A v1, ID 73823, DOI: 10.5258/SOTON/WP00839)",
+      "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "popyear": 2025,
+      "resolution": "3 arc-seconds (~100m at equator)",
+      "crs": "EPSG:4326",
+      "ok": true,
+      "skipped_existing": false,
+      "status": 200,
+      "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/IDN/v1/100m/constrained/idn_pop_2025_CN_100m_R2025A_v1.tif",
+      "path": "data\\raw\\worldpop\\idn_pop_2025_CN_100m_R2025A_v1.tif",
+      "size_bytes": 169339409,
+      "last_modified": "Sun, 03 Aug 2025 00:26:25 GMT",
+      "sha256": "b428a90c3cd2b74b515becd6ad089a0212398636165ed3837a637c6f7e6a9a30",
+      "acquired_utc": "2026-12-01T15:08:18.687172+00:00"
+    }
+  },
+  "finished_utc": "2026-12-01T15:08:18.688190+00:00"
+}
